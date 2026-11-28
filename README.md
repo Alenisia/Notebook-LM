@@ -5,7 +5,7 @@ https://notebook.google.com/notebook/71139824-a415-4494-b2a0-54eef69a404a
 [Chat Notbook LM - Curso DIO.pdf](https://github.com/user-attachments/files/35559573/Chat.Notbook.LM.-.Curso.DIO.pdf)
 [Fonte de Dados - Notebook LM.txt](https://github.com/user-attachments/files/35559581/Fonte.de.Dados.-.Notebook.LM.txt)
 
-Fontes de vídeo - São Canais renomados com professores qualificados
+Fontes de vídeo - São Canais renomados
 
 https://www.youtube.com/watch?v=2_2xi25EyZM
 
